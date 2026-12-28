@@ -32,6 +32,8 @@ When upstream changes, updating a skill replaces local edits. In non-interactive
 
 **Browse skills at:** https://skills.sh/
 
+**In Claude Code cloud sessions** (`CLAUDE_CODE_REMOTE=true`), prefix every `npx skills` command with `NODE_USE_ENV_PROXY=1`. Without it, the CLI ignores the session's proxy and the search fails.
+
 ## How to Help Users Find Skills
 
 ### Step 1: Understand What They Need
